@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HS Store</title>
+    
+    <meta property="og:title" content="HS Store">
+    <meta property="og:description" content="Mini E-Commerce project">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">HS Store</a>
+    <div class="nav-actions">
+        <button class="btn-outline">🌙 Mode</button>
+        <a href="cart.html" class="cart-icon">🛒 <span id="cart-count" class="badge">0</span></a>
+    </div>
+</header>
+
+<div class="container">
+    <div class="filters">
+        <input type="text" id="search" placeholder="Search products...">
+        <select id="category-filter">
+            <option value="all">All Categories</option>
+            <option value="electronics">Electronics</option>
+            <option value="fashion">Fashion</option>
+            <option value="home">Home & Living</option>
+            <option value="sports">Sports & Outdoor</option>
+            <option value="beauty">Beauty & Health</option>
+            <option value="books">Books</option>
+        </select>
+    </div>
+    
+    <div id="product-grid"></div>
+</div>
+
+<div id="toast"></div>
+
+<script src="assets/js/products.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>

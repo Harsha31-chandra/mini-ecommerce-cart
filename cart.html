@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - HS Store</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">HS Store</a>
+    <div class="nav-actions">
+        <button class="btn-outline">🌙 Mode</button>
+        <a href="cart.html" class="cart-icon">🛒 <span id="cart-count" class="badge">0</span></a>
+    </div>
+</header>
+
+<div class="container">
+    <div id="empty-msg" style="text-align:center; margin-top:50px; display:none;">
+        <h3>Your cart is empty 😔</h3>
+        <p style="color: #666; margin-bottom: 20px;">Looks like you haven't added anything yet.</p>
+        
+        <a href="index.html" class="btn-shop-now">
+            ← Go Back Shopping
+        </a>
+    </div>
+    
+    <div id="cart-items"></div>
+
+    <div id="cart-summary" class="cart-summary" style="display:none;">
+        <p>Subtotal: <span id="total-price">₹0</span></p>
+        <p style="color:green;">Discount (10% > ₹100): <span id="discount-price">₹0</span></p>
+        <hr style="margin:10px 0; border:0; border-top:1px solid #ddd;">
+        <h3>Total: <span id="final-price">₹0</span></h3>
+        
+        <button id="checkout-btn" style="width:100%; margin-top:10px; padding:15px;">Checkout</button>
+    </div>
+</div>
+
+<div id="toast"></div>
+
+<script src="assets/js/products.js"></script>
+<script src="assets/js/script.js"></script>
+<script src="assets/js/cart.js"></script>
+</body>
+</html>
